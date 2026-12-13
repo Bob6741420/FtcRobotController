@@ -36,6 +36,7 @@ public class RobotLocationPractice {
     }
 
     public void setX(double x){
-        this.x = x
+        this.x = x;
+
     }
 }
